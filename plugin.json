@@ -1,0 +1,12 @@
+{
+  "name": "omo-agy",
+  "displayName": "OmO for Antigravity",
+  "version": "0.1.0",
+  "description": "Oh My OpenAgent (Senpi) orchestration bundle for Antigravity CLI: model-tuned main system prompts, 19 skills, Sisyphus + 17 omo subagents, ast-grep/LSP/Context7/grep.app/shared omo-memory MCP servers, and ulw/boulder/LSP/comment-checker hooks.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "ulw 현재 프로젝트 구조를 파악하고 테스트까지 검증해줘",
+    "/ulw-plan 새 기능 구현을 위한 작업 계획을 세워줘",
+    "/review-work 현재 git diff의 코드 품질과 리스크를 점검해줘"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "mcpServers": {
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    },
+    "grep_app": {
+      "url": "https://mcp.grep.app"
+    },
+    "ast_grep": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/runtime/ast-grep-mcp/cli.js", "mcp"],
+      "env": {
+        "OMO_AST_GREP_IDLE_TIMEOUT_MS": "0"
+      }
+    },
+    "lsp": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/runtime/lsp-daemon/dist/cli.js", "mcp"]
+    },
+    "memory": {
+      "command": "node",
+      "args": ["${PLUGIN_ROOT}/runtime/mcp/memory-mcp.mjs"],
+      "env": {
+        "OMO_AGY_DATA_DIR": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "omo-session-start": {
+    "SessionStart": [
+      {
+        "type": "command",
+        "command": "node ./runtime/hooks/session-start.mjs",
+        "timeout": 15
+      }
+    ]
+  },
+  "omo-pre-invocation": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./runtime/hooks/pre-invocation.mjs",
+        "timeout": 15
+      }
+    ]
+  },
+  "omo-post-edit-checks": {
+    "PostToolUse": [
+      {
+        "matcher": "write_file|edit_file",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node ./runtime/hooks/post-tool-use.mjs",
+            "timeout": 15
+          }
+        ]
+      }
+    ]
+  },
+  "omo-ulw-continuation": {
+    "Stop": [
+      {
+        "type": "command",
+        "command": "node ./runtime/hooks/stop.mjs",
+        "timeout": 10
+      }
+    ]
+  }
+}
