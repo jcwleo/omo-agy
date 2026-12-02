@@ -3,7 +3,7 @@ name: omo-writing
 description: "Documentation, prose, technical writing"
 mainAgent: false
 subagent: true
-model: inherit
+model: flash
 tools:
   - read_file
   - write_file

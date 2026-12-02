@@ -3,7 +3,7 @@ name: omo-plan-reviewer
 description: "Expert reviewer for evaluating work plans against rigorous clarity, verifiability, and completeness standards."
 mainAgent: false
 subagent: true
-model: pro
+model: inherit
 tools:
   - read_file
   - run_command

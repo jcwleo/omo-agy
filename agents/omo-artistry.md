@@ -3,7 +3,7 @@ name: omo-artistry
 description: "Complex problem-solving with unconventional, creative approaches - beyond standard patterns"
 mainAgent: false
 subagent: true
-model: pro
+model: inherit
 tools:
   - read_file
   - write_file

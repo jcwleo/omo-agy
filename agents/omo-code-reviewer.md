@@ -3,7 +3,7 @@ name: omo-code-reviewer
 description: "Code-quality reviewer for final review gates (review-work, ulw-execute). Audits diffs, tests, and risk, then writes an artifact-backed review report."
 mainAgent: false
 subagent: true
-model: pro
+model: inherit
 tools:
   - read_file
   - edit_file

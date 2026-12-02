@@ -3,7 +3,7 @@ name: omo-visual-engineering
 description: "Visual design, UI/UX, frontend, styling, animation, and design systems"
 mainAgent: false
 subagent: true
-model: pro
+model: inherit
 tools:
   - read_file
   - write_file

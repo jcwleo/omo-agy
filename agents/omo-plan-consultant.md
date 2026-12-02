@@ -3,7 +3,7 @@ name: omo-plan-consultant
 description: "Pre-planning consultant that analyzes requests to identify hidden intentions, ambiguities, and AI failure points."
 mainAgent: false
 subagent: true
-model: pro
+model: inherit
 tools:
   - read_file
   - run_command

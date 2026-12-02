@@ -3,7 +3,7 @@ name: omo-qa-executor
 description: "Manual QA executor for final review gates (review-work, ulw-execute). Runs real scenarios and records artifact-backed surface evidence."
 mainAgent: false
 subagent: true
-model: inherit
+model: flash
 tools:
   - read_file
   - edit_file
